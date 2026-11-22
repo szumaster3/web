@@ -22,7 +22,7 @@
   {
     "date": "05.08.2025",
     "title": "Support panel update 1.0.1",
-    "body": "Changelogs:\n- Fix multiple opening panel on plugin reload;\n- NPC load dynamically from cache instead of hardcoded values;\n\nCompiled code\n<a href=\"../../data/upload/ModPanelPlugin.zip\">Proceed to download </a>\nSource code\n<a href=\"../../data/upload/ModPanelPlugin-source.zip\">Proceed to download </a></div>"
+    "body": "Changelogs:\n- Fix multiple opening panel on plugin reload;\n- NPC load dynamically from cache instead of hardcoded values;\n\nCompiled code\n<a href=\"data/upload/dl_plugin/ModPanelPlugin.zip\">Proceed to download </a>\nSource code\n<a href=\"data/upload/dl_plugin/ModPanelPlugin-source.zip\">Proceed to download </a>"
   },
   {
     "date": "05.08.2025",
