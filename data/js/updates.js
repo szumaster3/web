@@ -5,6 +5,25 @@ const previous = document.querySelector('#previous-page');
 const next = document.querySelector('#next-page');
 const pagePicker = document.querySelector('#page-picker');
 const perPage = 6;
+const t = (key, params) => (window.i18n ? window.i18n.t(key, params) : key);
+let statusKey = null;
+let totalPages = 0;
+
+function setStatus(key) {
+  statusKey = key;
+  status.textContent = key ? t(key) : '';
+}
+
+function refreshPickerLabels() {
+  Array.from(pagePicker.options).forEach(option => {
+    option.text = t('updates.page', { page: option.value, total: totalPages });
+  });
+}
+
+document.addEventListener('languagechange', () => {
+  if (statusKey) status.textContent = t(statusKey);
+  refreshPickerLabels();
+});
 
 function appendInline(container, inline) {
   const template = document.createElement('template');
@@ -80,14 +99,15 @@ function buildRelease(post) {
 }
 
 async function loadUpdates() {
-  status.textContent = 'Loading release notes…';
+  setStatus('updates.loading');
   try {
     const response = await fetch('main/messages.json');
     if (!response.ok) throw new Error('Release notes are unavailable.');
     const posts = await response.json();
     const pageCount = Math.ceil(posts.length / perPage);
+    totalPages = pageCount;
     if (pageCount === 0) {
-      status.textContent = 'No release notes yet.';
+      setStatus('updates.empty');
       return;
     }
     posts.reverse();
@@ -102,7 +122,7 @@ async function loadUpdates() {
     }
 
     for (let page = 1; page <= pageCount; page += 1) {
-      pagePicker.add(new Option(`Page ${page} of ${pageCount}`, page));
+      pagePicker.add(new Option(t('updates.page', { page, total: pageCount }), page));
     }
     pagePicker.addEventListener('change', () => renderPage(Number(pagePicker.value)));
     previous.addEventListener('click', () => {
@@ -114,10 +134,10 @@ async function loadUpdates() {
       renderPage(page, page === pageCount);
     });
     renderPage(1);
-    status.textContent = '';
+    setStatus(null);
     pagination.hidden = pageCount === 1;
   } catch {
-    status.textContent = 'Release notes could not be loaded. Refresh the page to try again.';
+    setStatus('updates.error');
   }
 }
 

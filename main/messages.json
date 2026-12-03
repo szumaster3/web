@@ -443,5 +443,10 @@
 	"date": "08.11.2026",
 	"title": "Interface Editor Version: 1.0.23",
 	"body": "Changelog:\n- Fixed CS1 section height and component type filtering across the entire hierarchy\n- Improved mouse resizing with edge detection, larger handles, cursor feedback, and layout-aware positioning\n- Added Tab, Fixed, and Full Screen view modes with working zoom controls\n- Added keyboard component positioning (1 px / 10 px with Shift)\n- Added interface duplication, deletion, and cross-cache copying\n- Added component reordering, text search, and custom interface indexes\n- Added custom IF1 component names and IF3 key code editing\n- Added model and sprite pickers, event ID insertion, and bulk sprite folder import\n- Fixed multi-frame sprite encoding, interface cleaning, model list handling, and template-based component creation\n- Improved layer scrolling and component selection handling"
+  },
+  {
+	"date": "25.11.2026",
+	"title": "Editor Version: 2.0.23+20261125",
+	"body": "Changelog:\n- Added dedicated data models, decoders, encoders, and Swing editors for revision 530 cache definitions and configurations\n- Added 3D previews for sequences and spot animations with playback, frame selection, model rotation, and zoom\n- Split the IF1 and IF3 browser into separate interface and component lists\n- Fixed File Manager exports and preserved archive metadata during file replacement\n- Updated Index Replacer to copy JS5 sectors and reference tables, including encrypted archives\n- Updated Region Manager to transfer maps and landscapes together and accept XTEA keys as arrays or comma-separated strings in keys.json\n- Verified byte-for-byte round trips for 56,048 records, component saving and cloning, and transfer of a region with an encrypted landscape"
   }
 ]

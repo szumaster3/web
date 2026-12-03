@@ -3,54 +3,61 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Oculus is a community-built RSPS model viewer. Preview 3D models and export them as DAT files.">
+    <meta name="description" content="Oculus is a community-built model viewer for RS2 private servers. Preview 3D models and export them to DAT format." data-i18n-attr="content:meta.model">
     <meta name="theme-color" content="#0b1017">
-    <title>Model viewer — RS2 Index</title>
+    <title data-i18n="title.model">Model viewer — RS2 Index</title>
     <link rel="icon" href="../../data/favicon/favicon-32x32.png" sizes="32x32">
     <link rel="stylesheet" href="../../data/css/default.css">
+    <script src="../../data/js/i18n.js" defer></script>
   </head>
   <body id="top">
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
     <header class="site-header">
       <div class="shell header-inner">
         <a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">R</span> RS2 <span>Index</span></a>
-        <nav class="site-nav" aria-label="Main navigation">
-          <a href="../../index.html#tools">Tools</a>
-          <a href="../../index.html#updates">Updates</a>
-          <a href="../../index.html#community">Community</a>
+        <nav class="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.aria">
+          <a href="../../index.html#tools" data-i18n="nav.tools">Tools</a>
+          <a href="../../index.html#updates" data-i18n="nav.updates">Updates</a>
+          <a href="../../index.html#community" data-i18n="nav.community">Community</a>
         </nav>
-        <a class="header-link" href="https://github.com/szumaster3">GitHub</a>
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.group">
+            <button class="lang-btn" type="button" data-lang="en" aria-pressed="true" aria-label="English" title="English"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="7"/></svg></button>
+            <button class="lang-btn" type="button" data-lang="pl" aria-pressed="false" aria-label="Polski" title="Polski"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="20" fill="#fff"/><rect y="20" width="60" height="20" fill="#dc143c"/></svg></button>
+          </div>
+          <a class="header-link" href="https://github.com/szumaster3">GitHub</a>
+        </div>
       </div>
     </header>
 
     <main id="main" class="shell detail-main">
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="../../index.html#tools">Tools &amp; plugins</a>
+      <nav class="breadcrumb" aria-label="Breadcrumb" data-i18n-attr="aria-label:detail.breadcrumb">
+        <a href="../../index.html#tools" data-i18n="detail.tools">Tools &amp; plugins</a>
         <span aria-hidden="true">/</span>
-        <span aria-current="page">Model viewer</span>
+        <span aria-current="page" data-i18n="model.name">Model viewer</span>
       </nav>
 
       <section class="detail-hero model" aria-labelledby="tool-title">
         <div class="detail-copy">
           <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Zm0 10 9-5M12 12 3 7m9 5v10"/></svg></span>
-          <p class="eyebrow">Tool</p>
-          <h1 id="tool-title">Model viewer</h1>
-          <p>Oculus is a community-built RSPS model viewer. Preview 3D models and export them as DAT files.</p>
+          <p class="eyebrow" data-i18n="detail.tool">Tool</p>
+          <h1 id="tool-title" data-i18n="model.name">Model viewer</h1>
+          <p data-i18n="model.hero">Oculus is a community-built model viewer for RS2 private servers. Preview 3D models and export them to DAT format.</p>
         </div>
         <div class="download-panel">
-          <h2>Downloads</h2>
+          <h2 data-i18n="detail.downloads">Downloads</h2>
           <div class="actions">
-            <a class="button" href="../../data/upload/dl_model_viewer/oculus.zip" download>Download oculus.zip</a>
+            <a class="button" href="../../data/upload/dl_model_viewer/oculus.zip" download data-i18n="dl.oculus">Download oculus.zip</a>
           </div>
         </div>
       </section>
 
       <section class="section related-section" aria-labelledby="related-title">
-        <div class="section-heading"><h2 id="related-title">More tools &amp; plugins</h2></div>
+        <div class="section-heading"><h2 id="related-title" data-i18n="detail.related">More tools &amp; plugins</h2></div>
         <ul class="related-links">
-          <li><a href="1.html">Cache editor</a></li>
-          <li><a href="2.html">Interface editor</a></li>
-          <li><a href="plugin.html">Support panel</a></li>
+          <li><a href="1.html" data-i18n="cache.name">Cache editor</a></li>
+          <li><a href="2.html" data-i18n="interface.name">Interface editor</a></li>
+          <li><a href="plugin.html" data-i18n="plugin.name">Support panel</a></li>
         </ul>
       </section>
     </main>
@@ -58,8 +65,9 @@
     <footer class="site-footer">
       <div class="shell footer-inner">
         <a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">R</span> RS2 <span>Index</span></a>
-        <p>&copy; 2006–2025 <a href="https://github.com/szumaster3">szumaster</a> · Original template by <a href="https://vikpe.org/">vikpe</a></p>
-        <a href="#top">Back to top</a>
+        <p data-i18n-html="footer.copy">&copy; 2026 <a href="https://github.com/szumaster3">szumaster</a> · Template based on a design by <a href="https://vikpe.org/">vikpe</a></p>
+        <a href="#top" data-i18n="footer.top">Back to top</a>
+        <p class="footer-note" data-i18n="footer.disclaimer">This site is not affiliated with or endorsed by Jagex Ltd.</p>
       </div>
     </footer>
   </body>
