@@ -34,6 +34,9 @@
       'tools.title': 'Tools & plugins',
       'tools.sub': 'Browse the available tools and download the latest version of each.',
       'tool.view': 'View tool',
+      'map.name': 'RSPSi — Map editor',
+      'map.card': 'Edit RS2 maps, terrain and objects.',
+      'tool.github': 'View on GitHub',
       'plugin.view': 'View plugin',
 
       'cache.name': 'Cache editor',
@@ -62,7 +65,12 @@
       'updates.error': 'Release notes could not be loaded. Refresh the page to try again.',
 
       'community.title': 'Community',
+      'private.title': 'Private projects',
       'community.related': 'Related projects',
+      'rs2.name': 'RS2 — Revision 578',
+      'rs2.description': 'Single-player 2009Scape fork migrated to revision 578 (2009-12-21).',
+      'game.name': 'RS2 — Ready to play',
+      'game.description': 'Ready-to-play revision 578 with a compiled server, client, cache and bundled Java.',
 
       'detail.breadcrumb': 'Breadcrumb',
       'detail.tools': 'Tools & plugins',
@@ -110,6 +118,9 @@
       'tools.title': 'Narzędzia i wtyczki',
       'tools.sub': 'Przeglądaj dostępne narzędzia i pobierz najnowszą wersję każdego z nich.',
       'tool.view': 'Zobacz narzędzie',
+      'map.name': 'RSPSi — Edytor map',
+      'map.card': 'Edytuj mapy, teren i obiekty RS2.',
+      'tool.github': 'Zobacz na GitHubie',
       'plugin.view': 'Zobacz wtyczkę',
 
       'cache.name': 'Edytor cache',
@@ -138,7 +149,12 @@
       'updates.error': 'Nie udało się wczytać informacji o wydaniach. Odśwież stronę i spróbuj ponownie.',
 
       'community.title': 'Społeczność',
+      'private.title': 'Projekty prywatne',
       'community.related': 'Powiązane projekty',
+      'rs2.name': 'RS2 — Rewizja 578',
+      'rs2.description': 'Jednoosobowy fork 2009Scape przeniesiony do rewizji 578 (2009-12-21).',
+      'game.name': 'RS2 — Gotowe do gry',
+      'game.description': 'Gotowa do gry rewizja 578 ze skompilowanym serwerem, klientem, cache i dołączoną Javą.',
 
       'detail.breadcrumb': 'Ścieżka nawigacji',
       'detail.tools': 'Narzędzia i wtyczki',

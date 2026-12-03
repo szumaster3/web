@@ -241,6 +241,7 @@ h2 {
 .interface { --tool-color: #6a4bc2; --tool-surface: #e6defa; }
 .model { --tool-color: #1e7fb8; --tool-surface: #d7ecf8; }
 .plugin { --tool-color: #c9740a; --tool-surface: #fbe6c8; }
+.map { --tool-color: #77752a; --tool-surface: #f0efcf; }
 .card-link { margin-top: auto; color: #b34700; font-size: 11px; font-weight: bold; }
 .card-link::before { content: "\00bb\00a0"; }
 
@@ -292,6 +293,7 @@ h2 {
 .community-links li { padding: 3px 0 3px 12px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Cpath d='M1 1l5 3-5 3z' fill='%23cc6600'/%3E%3C/svg%3E") no-repeat 0 8px; }
 .community-links li + li { border-top: 1px dotted #c3d0e0; }
 .community-links a, .related-links a { text-decoration: underline; }
+.community-links p { margin-top: 2px; color: var(--muted); font-size: 11px; }
 
 /* ---------- detail pages ---------- */
 .detail-main { padding-top: 10px; }
@@ -313,7 +315,7 @@ h2 {
 .download-panel { padding: 0 0 10px; background: #fff; }
 .download-panel h2 { margin-bottom: 8px; font-size: 13px; }
 .download-panel .actions { margin: 0; padding: 0 10px; }
-.related-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.related-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 6px; }
 .related-links a {
   display: block;
   padding: 6px 10px;
