@@ -448,5 +448,10 @@
 	"date": "25.11.2026",
 	"title": "Editor Version: 2.0.23+20261125",
 	"body": "Changelog:\n- Added dedicated data models, decoders, encoders, and Swing editors for revision 530 cache definitions and configurations\n- Added 3D previews for sequences and spot animations with playback, frame selection, model rotation, and zoom\n- Split the IF1 and IF3 browser into separate interface and component lists\n- Fixed File Manager exports and preserved archive metadata during file replacement\n- Updated Index Replacer to copy JS5 sectors and reference tables, including encrypted archives\n- Updated Region Manager to transfer maps and landscapes together and accept XTEA keys as arrays or comma-separated strings in keys.json\n- Verified byte-for-byte round trips for 56,048 records, component saving and cloning, and transfer of a region with an encrypted landscape"
+  },
+  {
+	"date": "03.12.2026",
+	"title": "Editor Version: 2.0.24+20261203",
+	"body": "Changelog:\n- Made revision 578 the default cache format, retained the legacy profile, and expanded the editor to 33 modules\n- Preserved opcode order, duplicate records, and explicit default values when editing definitions\n- Added editors for IF3 interfaces, Quick Chat, models, animations, and textures, with software previews for models and interfaces\n- Added conflict detection, rollback, and post-write checks for JS5 edits\n- Fixed item model ID and NPC lighting validation, IF3 flag and cursor decoding, and zero-width line rendering\n- Added regression tests for these fixes and verified that item, NPC, and object edits survive reopening the cache"
   }
 ]
