@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="An interface editing tool originally created by Shnek and refactored for revision 530. Create and edit game interfaces and their components." data-i18n-attr="content:meta.interface">
+    <meta name="description" content="A RuneScape interface editor originally created by Shnek, rewritten in Kotlin and adapted for revision 578. Create, edit and preview game interfaces." data-i18n-attr="content:meta.interface">
     <meta name="theme-color" content="#1d4b86">
     <title data-i18n="title.interface">Interface editor - RS2 Index</title>
     <link rel="icon" href="../../data/favicon/favicon-32x32.png" sizes="32x32">
@@ -42,15 +42,68 @@
           <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M10 9v11"/></svg></span>
           <p class="eyebrow" data-i18n="detail.tool">Tool</p>
           <h1 id="tool-title" data-i18n="interface.name">Interface editor</h1>
-          <p data-i18n="interface.hero">An interface editing tool originally created by Shnek and refactored for revision 530. Create and edit game interfaces and their components.</p>
+          <p data-i18n="interface.hero">Originally created by Shnek, rewritten in Kotlin and adapted for RuneScape revision 578. Create, edit, preview and manage game interfaces and their components directly in the cache.</p>
         </div>
         <div class="download-panel">
           <h2 data-i18n="detail.downloads">Downloads</h2>
+          <p class="interface-version" data-i18n="interface.version">Version 1.0.34 · Revision 578</p>
           <div class="actions">
-            <a class="button" href="https://github.com/szumaster3/web/blob/master/data/upload/Interface.Editor.v1.0.31.zip" data-i18n="dl.releases">Download</a>
+            <a class="button" href="../../data/upload/Interface.Editor.v1.0.34.zip" download data-i18n="interface.download">Download v1.0.34</a>
             <a class="button button-secondary" href="https://github.com/szumaster3/Interface-tool" data-i18n="dl.source">Source code</a>
           </div>
         </div>
+      </section>
+
+      <section class="section" aria-labelledby="preview-title">
+        <div class="section-heading"><h2 id="preview-title" data-i18n="interface.preview">Editor preview</h2></div>
+        <figure class="interface-screenshot">
+          <a href="../../data/img/interface_tool.webp" target="_blank" rel="noopener noreferrer">
+            <img src="../../data/img/interface_tool.webp" width="1008" height="759" alt="Interface Editor 1.0.34 showing the component tree, interface preview and property editor." data-i18n-attr="alt:interface.image.alt">
+          </a>
+          <figcaption data-i18n="interface.image.caption">Click the screenshot to view it at full resolution.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section" aria-labelledby="features-title">
+        <div class="section-heading"><h2 id="features-title" data-i18n="interface.features">Features</h2></div>
+        <div class="interface-info release-body">
+          <ul>
+            <li data-i18n="interface.feature.1">Create and edit interfaces and component properties with a live preview, tree and list navigation.</li>
+            <li data-i18n="interface.feature.2">Tab, Fixed and Full Screen preview modes, zoom, grid and component positioning.</li>
+            <li data-i18n="interface.feature.3">Sprite, model and color pickers, font preview, and component copying between interfaces with Ctrl+C / Ctrl+V.</li>
+            <li data-i18n="interface.feature.4">Undo/Redo, activity logs, cache backups and configurable export paths.</li>
+            <li data-i18n="interface.feature.5">Human-readable definition dumps for items, models, sprites, interfaces, CS2 scripts and font metrics.</li>
+            <li data-i18n="interface.feature.6">Cache management powered by rs-cache-library 6.8.1.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="requirements-title">
+        <div class="section-heading"><h2 id="requirements-title" data-i18n="interface.requirements">Requirements</h2></div>
+        <div class="interface-info release-body">
+          <ul>
+            <li data-i18n="interface.java">Java 8 or later.</li>
+            <li data-i18n="interface.cache">A compatible RuneScape revision 578 cache (not included).</li>
+          </ul>
+          <p><span data-i18n="interface.archive">Historical caches are available from the</span> <a href="https://archive.openrs2.org/">OpenRS2 Archive</a>.</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="changelog-title">
+        <div class="section-heading"><h2 id="changelog-title" data-i18n="interface.changelog">Changelog</h2></div>
+        <details class="release" open>
+          <summary><strong>Interface Editor v1.0.34</strong><time datetime="2026-12-16">16.12.2026</time></summary>
+          <div class="release-body">
+            <ul>
+            <li data-i18n="interface.change.1">Migrated to revision 578, replaced the legacy com.alex cache backend with rs-cache-library 6.8.1, and updated IF3 decoding and encoding.</li>
+            <li data-i18n="interface.change.2">Refactored the editor UI into smaller classes, reorganized the toolbar and menus, and separated screen modes from the window layout.</li>
+            <li data-i18n="interface.change.3">Added Ctrl+C / Ctrl+V component copying, expanded Undo/Redo to component properties and pickers, and added save/discard options on exit.</li>
+            <li data-i18n="interface.change.4">Added decoded TXT definition dumps and configurable output paths for dumps, exports and backups.</li>
+            <li data-i18n="interface.change.5">Added live activity logs with selection tracking, selectable history, TXT saving, clipboard copying and clearing; improved the font preview dialog.</li>
+            </ul>
+            <p><a href="../../index.html#updates" data-i18n="interface.more.releases">View all release notes</a></p>
+          </div>
+        </details>
       </section>
 
       <section class="section related-section" aria-labelledby="related-title">

@@ -17,6 +17,8 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
   background: #163457 repeating-linear-gradient(45deg, #1a3c63 0 2px, #163457 2px 4px);
 }
 body {
@@ -56,6 +58,9 @@ section[id], aside[id] { scroll-margin-top: 8px; }
 
 /* ---------- header ---------- */
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 4;
   background: linear-gradient(#6a9ddb 0%, #3f74b8 48%, #285a9c 50%, #1d4b86 100%);
   border-bottom: 3px solid var(--accent);
 }
@@ -152,7 +157,7 @@ section[id], aside[id] { scroll-margin-top: 8px; }
   flex: 0 0 300px;
   height: 200px;
   border: 3px double var(--line-dark);
-  background: #000 url("../img/rs2-crystal.webp") center / cover no-repeat;
+  background: #000 url("../img/index_page.webp") center / cover no-repeat;
   box-shadow: 2px 2px 4px #7d98bb;
 }
 .hero-content { flex: 1; }
@@ -315,6 +320,13 @@ h2 {
 .download-panel { padding: 0 0 10px; background: #fff; }
 .download-panel h2 { margin-bottom: 8px; font-size: 13px; }
 .download-panel .actions { margin: 0; padding: 0 10px; }
+/* Tool screenshots and interface editor detail */
+.interface-version { margin: 0 10px 8px; color: var(--muted); font: 11px var(--mono); }
+.interface-screenshot, .cache-screenshot { margin: 0; padding: 4px; border: 1px solid var(--line-dark); background: var(--box); }
+.interface-screenshot a, .cache-screenshot a { display: block; }
+.interface-screenshot img, .cache-screenshot img { display: block; width: 100%; height: auto; border: 1px solid var(--line-dark); }
+.interface-screenshot figcaption, .cache-screenshot figcaption { padding: 4px 2px 0; font-size: 11px; color: var(--muted); text-align: center; }
+.interface-info { border: 1px solid var(--line-dark); }
 .related-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 6px; }
 .related-links a {
   display: block;
@@ -340,6 +352,7 @@ h2 {
 
 /* ---------- small screens ---------- */
 @media (max-width: 700px) {
+  html { scroll-padding-top: 106px; }
   body { border: 0; }
   .header-inner { grid-template-areas: "brand" "actions" "nav"; grid-template-columns: 1fr; }
   .header-actions { padding-bottom: 6px; }
@@ -352,4 +365,8 @@ h2 {
 @media (max-width: 420px) {
   .release summary { grid-template-columns: minmax(0, 1fr) auto; }
   .release time { grid-row: 2; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }

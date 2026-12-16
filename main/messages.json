@@ -453,5 +453,10 @@
 	"date": "03.12.2026",
 	"title": "Editor Version: 2.0.24+20261203",
 	"body": "Changelog:\n- Made revision 578 the default cache format, retained the legacy profile, and expanded the editor to 33 modules\n- Preserved opcode order, duplicate records, and explicit default values when editing definitions\n- Added editors for IF3 interfaces, Quick Chat, models, animations, and textures, with software previews for models and interfaces\n- Added conflict detection, rollback, and post-write checks for JS5 edits\n- Fixed item model ID and NPC lighting validation, IF3 flag and cursor decoding, and zero-width line rendering\n- Added regression tests for these fixes and verified that item, NPC, and object edits survive reopening the cache"
+  },
+  {
+    "date": "16.12.2026",
+    "title": "Interface Editor Version: 1.0.34",
+    "body": "Changelog:\n- Migrated to revision 578, replaced the legacy com.alex cache backend with rs-cache-library 6.8.1, and updated IF3 decoding and encoding.\n- Refactored the editor UI into smaller classes, reorganized the toolbar and menus, and separated screen modes from the window layout.\n- Added Ctrl+C / Ctrl+V component copying, expanded Undo/Redo to component properties and pickers, and added save/discard options on exit.\n- Added decoded TXT definition dumps and configurable output paths for dumps, exports and backups.\n- Added live activity logs with selection tracking, selectable history, TXT saving, clipboard copying and clearing; improved the font preview dialog."
   }
 ]
