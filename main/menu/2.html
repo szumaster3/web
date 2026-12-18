@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A RuneScape interface editor originally created by Shnek, rewritten in Kotlin and adapted for revision 578. Create, edit and preview game interfaces." data-i18n-attr="content:meta.interface">
+    <meta name="description" content="RuneScape revision 578 interface editor with integrated CS2 decompiler, compiler and event argument editing. Create, edit and preview IF3 interfaces directly in the cache." data-i18n-attr="content:meta.interface">
     <meta name="theme-color" content="#1d4b86">
     <title data-i18n="title.interface">Interface editor - RS2 Index</title>
     <link rel="icon" href="../../data/favicon/favicon-32x32.png" sizes="32x32">
@@ -42,13 +42,13 @@
           <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M10 9v11"/></svg></span>
           <p class="eyebrow" data-i18n="detail.tool">Tool</p>
           <h1 id="tool-title" data-i18n="interface.name">Interface editor</h1>
-          <p data-i18n="interface.hero">Originally created by Shnek, rewritten in Kotlin and adapted for RuneScape revision 578. Create, edit, preview and manage game interfaces and their components directly in the cache.</p>
+          <p data-i18n="interface.hero">Originally created by Shnek, rewritten in Kotlin and adapted for RuneScape revision 578. Edit IF3 interfaces, their components and CS2 scripts directly in the cache.</p>
         </div>
         <div class="download-panel">
           <h2 data-i18n="detail.downloads">Downloads</h2>
-          <p class="interface-version" data-i18n="interface.version">Version 1.0.34 · Revision 578</p>
+          <p class="interface-version" data-i18n="interface.version">Version 1.0.35 · Revision 578</p>
           <div class="actions">
-            <a class="button" href="../../data/upload/RS Interface Editor 578-v1.0.35.zip" download data-i18n="interface.download">Download v1.0.34</a>
+            <a class="button" href="../../data/upload/RS%20Interface%20Editor%20578-v1.0.35.zip" download data-i18n="interface.download">Download v1.0.35</a>
             <a class="button button-secondary" href="https://github.com/szumaster3/Interface-tool" data-i18n="dl.source">Source code</a>
           </div>
         </div>
@@ -58,7 +58,7 @@
         <div class="section-heading"><h2 id="preview-title" data-i18n="interface.preview">Editor preview</h2></div>
         <figure class="interface-screenshot">
           <a href="../../data/img/interface_tool.webp" target="_blank" rel="noopener noreferrer">
-            <img src="../../data/img/interface_tool.webp" width="1008" height="759" alt="Interface Editor 1.0.34 showing the component tree, interface preview and property editor." data-i18n-attr="alt:interface.image.alt">
+            <img src="../../data/img/interface_tool.webp" width="1008" height="759" alt="Interface Editor preview showing the component tree, interface preview and property editor." data-i18n-attr="alt:interface.image.alt">
           </a>
           <figcaption data-i18n="interface.image.caption">Click the screenshot to view it at full resolution.</figcaption>
         </figure>
@@ -68,13 +68,19 @@
         <div class="section-heading"><h2 id="features-title" data-i18n="interface.features">Features</h2></div>
         <div class="interface-info release-body">
           <ul>
-            <li data-i18n="interface.feature.1">Create and edit interfaces and component properties with a live preview, tree and list navigation.</li>
-            <li data-i18n="interface.feature.2">Tab, Fixed and Full Screen preview modes, zoom, grid and component positioning.</li>
-            <li data-i18n="interface.feature.3">Sprite, model and color pickers, font preview, and component copying between interfaces with Ctrl+C / Ctrl+V.</li>
-            <li data-i18n="interface.feature.4">Undo/Redo, activity logs, cache backups and configurable export paths.</li>
-            <li data-i18n="interface.feature.5">Human-readable definition dumps for items, models, sprites, interfaces, CS2 scripts and font metrics.</li>
-            <li data-i18n="interface.feature.6">Cache management powered by rs-cache-library 6.8.1.</li>
+            <li data-i18n="interface.feature.1">Native revision 578 IF3 decoding and encoding with rs-cache-library 6.8.1.</li>
+            <li data-i18n="interface.feature.2">Real-time interface preview, drag-and-drop positioning, resizing, zoom, alignment and grid controls.</li>
+            <li data-i18n="interface.feature.3">Component management, tree and list navigation, custom component names and compatible name hashes.</li>
+            <li data-i18n="interface.feature.4">Integrated CS2 decompiler, source editor and compiler with script creation and duplication.</li>
+            <li data-i18n="interface.feature.5">CS2 event hooks and typed argument editing, including sprite and model selectors, color pickers and widget references.</li>
+            <li data-i18n="interface.feature.6">Advanced search across interfaces, resource IDs, script arguments and saved CS2 references.</li>
+            <li data-i18n="interface.feature.7">Sprite and 3D model libraries with previews, import, export and asset selection; cache font preview.</li>
+            <li data-i18n="interface.feature.8">Fixed, resizable, full-screen, sidebar and overlay preview modes, including inventory previews.</li>
+            <li data-i18n="interface.feature.9">Undo/Redo, activity logs, manual cache backups and centralized TOML path configuration.</li>
+            <li data-i18n="interface.feature.10">Interface import/export, component copying, cross-cache transfers, definition dumps and transparent PNG screenshots.</li>
           </ul>
+          <p data-i18n="interface.validation">Binary round-trip audits confirmed byte-for-byte equivalence for all 31,390 IF3 components and 2,833 CS2 scripts in the tested revision 578 cache. This validates binary decoding and encoding, not byte-identical recompilation of every decompiled script.</p>
+          <p data-i18n="interface.cs2.limit">CS2 source editing uses signature validation; event arguments with unresolved types are displayed as raw values. The visual preview does not execute arbitrary client scripts or server logic.</p>
         </div>
       </section>
 
@@ -85,6 +91,7 @@
             <li data-i18n="interface.java">Java 8 or later.</li>
             <li data-i18n="interface.cache">A compatible RuneScape revision 578 cache (not included).</li>
           </ul>
+          <p data-i18n="interface.config">Extract the ZIP, set the cache path in config.toml and launch the JAR. Back up your cache manually before editing.</p>
           <p><span data-i18n="interface.archive">Historical caches are available from the</span> <a href="https://archive.openrs2.org/">OpenRS2 Archive</a>.</p>
         </div>
       </section>
@@ -92,6 +99,24 @@
       <section class="section" aria-labelledby="changelog-title">
         <div class="section-heading"><h2 id="changelog-title" data-i18n="interface.changelog">Changelog</h2></div>
         <details class="release" open>
+          <summary><strong>Interface Editor v1.0.35</strong><time datetime="2026-12-18">18.12.2026</time></summary>
+          <div class="release-body">
+            <ul>
+              <li data-i18n="interface.change.135.1">Added an integrated CS2 decompiler, source editor and compiler, with syntax highlighting, validation, script creation, duplication and saving to cache index 12.</li>
+              <li data-i18n="interface.change.135.2">Added script selection by name or ID, event hook editing, typed argument values and transmit filter management.</li>
+              <li data-i18n="interface.change.135.3">Added automatic argument type inference from CS2 usage, with sprite thumbnails, color previews, named widget references and existing sprite/model pickers.</li>
+              <li data-i18n="interface.change.135.4">Added script usage lookup for saved interface hooks and direct CS2 calls; unresolved dynamic references remain separate.</li>
+              <li data-i18n="interface.change.135.5">Added component name resolution from index 3 hash names, custom names and compatible hash generation.</li>
+              <li data-i18n="interface.change.135.6">Unified the CS2 listener grid with the property editor, restored compact 21 px rows and improved scrolling, asset selection and preview sizing.</li>
+              <li data-i18n="interface.change.135.7">Improved responsiveness with asynchronous signature and asset lookups, bounded LRU caches, generation-based refresh and reuse of unchanged UI rows.</li>
+              <li data-i18n="interface.change.135.8">Replaced config.properties with config.toml, centralized import, export and dump paths, and switched to manual cache backups.</li>
+              <li data-i18n="interface.change.135.9">Binary round-trip audits confirmed byte-for-byte matches for 31,390 IF3 components and 2,833 CS2 scripts in the tested revision 578 cache.</li>
+              <li data-i18n="interface.change.135.10">Updated the About dialog, credits and editor documentation.</li>
+            </ul>
+            <p><a href="../../index.html#updates" data-i18n="interface.more.releases">View all release notes</a></p>
+          </div>
+        </details>
+        <details class="release">
           <summary><strong>Interface Editor v1.0.34</strong><time datetime="2026-12-16">16.12.2026</time></summary>
           <div class="release-body">
             <ul>
