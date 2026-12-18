@@ -467,6 +467,6 @@
   {
     "date": "18.12.2026",
     "title": "Interface Editor Version: 1.0.36",
-    "body": "Changelog:\n- Fixed newly assigned CS2 scripts being lost when saving interface components.\n- Scripts without arguments are assigned immediately. Scripts with arguments are assigned after the arguments are validated.\n\n<a href=\"main/menu/2.html\">Interface Editor</a> · <a href=\"data/upload/RS%20Interface%20Editor%20578-v1.0.36.zip\">Download v1.0.36</a>"
+    "body": "Changelog:\n- Fixed newly assigned CS2 scripts being lost when saving interface components.\n- Scripts without arguments are assigned immediately. Scripts with arguments are assigned after the arguments are validated.\n\n<a href=\"main/menu/2.html\">Interface Editor</a> · <a href=\"data/upload/libs.zip\">Download v1.0.36</a>"
   }
 ]
