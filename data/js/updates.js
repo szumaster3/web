@@ -38,9 +38,12 @@ function appendInline(container, inline) {
         copyNodes(node, element);
         target.append(element);
       } else if (node.nodeName === 'A') {
-        const href = URL.canParse(node.getAttribute('href'), document.baseURI)
-          ? new URL(node.getAttribute('href'), document.baseURI)
-          : null;
+        let href;
+        try {
+          href = new URL(node.getAttribute('href'), document.baseURI);
+        } catch {
+          href = null;
+        }
         if (href && ['http:', 'https:'].includes(href.protocol)) {
           const link = document.createElement('a');
           link.href = href.href;

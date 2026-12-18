@@ -3,6 +3,7 @@
 
   const STORAGE_KEY = 'rs2index.lang';
   const DEFAULT_LANG = 'en';
+  const INTERFACE_VERSION = '1.0.37';
 
   const dictionary = {
     en: {
@@ -13,21 +14,21 @@
       'nav.community': 'Community',
       'lang.group': 'Language',
 
-      'title.index': 'RS2 Index - RuneScape fan projects',
+      'title.index': 'RS2 Index - My personal blog',
       'title.cache': 'Cache editor - RS2 Index',
       'title.interface': 'Interface editor - RS2 Index',
       'title.model': 'Model viewer - RS2 Index',
       'title.plugin': 'Support panel - RS2 Index',
 
-      'meta.index': 'An independent RuneScape fan site dedicated to personal RS2 projects, game reimplementations, development tools and community resources.',
+      'meta.index': 'My personal blog about RuneScape, RS2 development, tools and project updates.',
       'meta.cache': 'A Kotlin-based cache management suite for higher-revision RS2 caches. Browse, edit, and manage game definitions.',
       'meta.interface': 'RuneScape revision 578 interface editor with integrated CS2 decompiler, compiler and event argument editing. Create, edit and preview IF3 interfaces directly in the cache.',
       'meta.model': 'Oculus is a community-built model viewer for RS2 private servers. Preview 3D models and export them to DAT format.',
       'meta.plugin': 'The Support panel brings an updated legacy client tool to 2009Scape. Administrators and modders can spawn items and NPCs or teleport in-game while testing and debugging.',
 
-      'hero.eyebrow': 'Independent fan projects',
-      'hero.title': 'Exploring the world of<br><span>RuneScape.</span>',
-      'hero.copy': 'An unofficial fan site dedicated to personal projects inspired by RuneScape, with a focus on RS2 reimplementations, game development tools and preserving the classic game experience.',
+      'hero.eyebrow': 'Personal blog',
+      'hero.title': 'My projects and adventures in<br><span>RuneScape.</span>',
+      'hero.copy': 'Welcome to my personal blog. I share my RuneScape and RS2 projects, tools I develop, release notes and resources from the community.',
       'hero.explore': 'Explore tools',
       'hero.notes': 'View release notes',
 
@@ -42,17 +43,9 @@
       'cache.name': 'Cache editor',
       'cache.card': 'Browse and edit game definitions in higher-revision RS2 caches.',
       'cache.hero': 'A Kotlin-based cache editor for higher-revision RS2 caches, including revision 578. Browse and edit item definitions, parameters, models, recolours and inventory options, and export data to TXT or DAT.',
-      'cache.preview': 'Editor preview',
-      'cache.image.alt': 'Cache editor showing the Cooking cape item definition, inventory options and recolour editor in revision 578.',
-      'cache.image.caption': 'Click the screenshot to view it at full resolution.',
       'interface.name': 'Interface editor',
       'interface.card': 'Create, edit and preview revision 578 interfaces with integrated CS2 script and event editing.',
       'interface.hero': 'Originally created by Shnek, rewritten in Kotlin and adapted for RuneScape revision 578. Edit IF3 interfaces, their components and CS2 scripts directly in the cache.',
-      'interface.version': 'Version 1.0.36 · Revision 578',
-      'interface.download': 'Download v1.0.36',
-      'interface.preview': 'Editor preview',
-      'interface.image.alt': 'Interface Editor preview showing the component tree, interface preview and property editor.',
-      'interface.image.caption': 'Click the screenshot to view it at full resolution.',
       'interface.features': 'Features',
       'interface.feature.1': 'Native revision 578 IF3 decoding and encoding with rs-cache-library 6.8.1.',
       'interface.feature.2': 'Real-time interface preview, drag-and-drop positioning, resizing, zoom, alignment and grid controls.',
@@ -90,8 +83,8 @@
       'interface.change.135.9': 'Binary round-trip audits confirmed byte-for-byte matches for 31,390 IF3 components and 2,833 CS2 scripts in the tested revision 578 cache.',
       'interface.change.135.10': 'Updated the About dialog, credits and editor documentation.',
       'interface.more.releases': 'View all release notes',
-      'interface.version': 'Version {version} · (Revision 578)',
-	  'interface.download': 'Download v{version}',
+      'interface.version': 'Version {version} · Revision 578',
+      'interface.download': 'Download v{version}',
 	  'model.name': 'Model viewer',
       'model.card': 'Preview models in 3D and export them to DAT format.',
       'model.hero': 'Oculus is a community-built model viewer for RS2 private servers. Preview 3D models and export them to DAT format.',
@@ -144,21 +137,21 @@
       'nav.community': 'Społeczność',
       'lang.group': 'Język',
 
-      'title.index': 'RS2 Index - Fanowskie projekty RuneScape',
+      'title.index': 'RS2 Index - Mój prywatny blog',
       'title.cache': 'Edytor cache - RS2 Index',
       'title.interface': 'Edytor interfejsów - RS2 Index',
       'title.model': 'Przeglądarka modeli - RS2 Index',
       'title.plugin': 'Panel wsparcia - RS2 Index',
 
-      'meta.index': 'Niezależna strona fanowska poświęcona prywatnym projektom RS2, reimplementacji gry, narzędziom deweloperskim i zasobom społeczności.',
+      'meta.index': 'Mój prywatny blog o RuneScape, projektach RS2, narzędziach i aktualizacjach.',
       'meta.cache': 'Pakiet do zarządzania cache napisany w Kotlinie, dla cache nowszych rewizji RS2. Przeglądaj, edytuj i zarządzaj definicjami gry.',
       'meta.interface': 'Edytor interfejsów RuneScape w rewizji 578 ze zintegrowanym dekompilatorem, kompilatorem CS2 i edycją argumentów zdarzeń. Twórz, edytuj i podglądaj interfejsy IF3 bezpośrednio w cache.',
       'meta.model': 'Oculus to przeglądarka modeli dla prywatnych serwerów RS2, tworzona przez społeczność. Podglądaj modele 3D i eksportuj je do formatu DAT.',
       'meta.plugin': 'Panel wsparcia przenosi zaktualizowane narzędzie ze starszego klienta do 2009Scape. Administratorzy i modderzy mogą podczas testów tworzyć przedmioty i NPC-e lub teleportować się w grze.',
 
-      'hero.eyebrow': 'Niezależne projekty fanowskie',
-      'hero.title': 'Odkrywamy świat<br><span>RuneScape.</span>',
-      'hero.copy': 'Nieoficjalna strona fanowska poświęcona prywatnym projektom inspirowanym RuneScape, ze szczególnym naciskiem na reimplementację RS2, narzędzia deweloperskie i zachowanie klasycznego charakteru gry.',
+      'hero.eyebrow': 'Prywatny blog',
+      'hero.title': 'Moje projekty i przygody w<br><span>RuneScape.</span>',
+      'hero.copy': 'Witaj na moim prywatnym blogu. Dzielę się tutaj projektami związanymi z RuneScape i RS2, tworzonymi przeze mnie narzędziami, aktualizacjami oraz zasobami społeczności.',
       'hero.explore': 'Zobacz narzędzia',
       'hero.notes': 'Zobacz informacje o wydaniach',
 
@@ -173,17 +166,9 @@
       'cache.name': 'Edytor cache',
       'cache.card': 'Przeglądaj i edytuj definicje gry w cache nowszych rewizji RS2.',
       'cache.hero': 'Edytor cache napisany w Kotlinie, przeznaczony dla nowszych rewizji RS2, w tym 578. Przeglądaj i edytuj definicje przedmiotów, parametry, modele, kolory oraz opcje ekwipunku i eksportuj dane do TXT lub DAT.',
-      'cache.preview': 'Podgląd edytora',
-      'cache.image.alt': 'Edytor cache z definicją przedmiotu Cooking cape, opcjami ekwipunku i edytorem kolorów w rewizji 578.',
-      'cache.image.caption': 'Kliknij zrzut ekranu, aby wyświetlić go w pełnej rozdzielczości.',
       'interface.name': 'Edytor interfejsów',
       'interface.card': 'Twórz, edytuj i podglądaj interfejsy rewizji 578 ze zintegrowaną edycją skryptów i zdarzeń CS2.',
       'interface.hero': 'Pierwotnie stworzony przez Shneka, przepisany na Kotlin i dostosowany do rewizji 578 RuneScape. Edytuj interfejsy IF3, ich komponenty oraz skrypty CS2 bezpośrednio w cache.',
-      'interface.version': 'Wersja 1.0.36 · Rewizja 578',
-      'interface.download': 'Pobierz v1.0.36',
-      'interface.preview': 'Podgląd edytora',
-      'interface.image.alt': 'Edytor interfejsów z drzewem komponentów, podglądem interfejsu i edytorem właściwości.',
-      'interface.image.caption': 'Kliknij zrzut ekranu, aby wyświetlić go w pełnej rozdzielczości.',
       'interface.features': 'Funkcje',
       'interface.feature.1': 'Natywne dekodowanie i kodowanie IF3 rewizji 578 z biblioteką rs-cache-library 6.8.1.',
       'interface.feature.2': 'Podgląd interfejsów na żywo, przeciąganie, zmiana rozmiaru, powiększanie, wyrównywanie i ustawienia siatki.',
@@ -222,8 +207,8 @@
       'interface.change.135.10': 'Zaktualizowano okno About, informacje o autorach i źródłach oraz dokumentację edytora.',
       'interface.more.releases': 'Zobacz wszystkie informacje o wydaniach',
       
-	  'interface.version': 'Wersja {version} · (Rewizja 578)',
-	  'interface.download': 'Pobierz v{version}',
+      'interface.version': 'Wersja {version} · Rewizja 578',
+      'interface.download': 'Pobierz v{version}',
 	  'model.name': 'Przeglądarka modeli',
       'model.card': 'Podglądaj modele w 3D i eksportuj je do formatu DAT.',
       'model.hero': 'Oculus to przeglądarka modeli dla prywatnych serwerów RS2, tworzona przez społeczność. Podglądaj modele 3D i eksportuj je do formatu DAT.',
@@ -290,6 +275,9 @@
 
   function t(key, params) {
     let text = (dictionary[current] && dictionary[current][key]) ?? dictionary[DEFAULT_LANG][key] ?? key;
+    if (key === 'interface.version' || key === 'interface.download') {
+      params = { version: INTERFACE_VERSION, ...params };
+    }
     if (params) {
       text = text.replace(/\{(\w+)\}/g, (match, name) => (name in params ? params[name] : match));
     }
@@ -298,6 +286,9 @@
 
   function apply() {
     document.documentElement.lang = current;
+    for (const link of document.querySelectorAll('.interface-download')) {
+      link.href = new URL('../../data/upload/dl_interface_tool/if3-v' + INTERFACE_VERSION + '.zip', document.baseURI).href;
+    }
 
     for (const element of document.querySelectorAll('[data-i18n]')) {
       element.textContent = t(element.dataset.i18n);

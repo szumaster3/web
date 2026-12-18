@@ -37,7 +37,7 @@
         <span aria-current="page" data-i18n="interface.name">Interface editor</span>
       </nav>
 
-		<section class="detail-hero interface" aria-labelledby="tool-title" data-version="1.0.37">
+		<section class="detail-hero interface" aria-labelledby="tool-title">
 		<div class="detail-copy">
 			<span class="tool-icon" aria-hidden="true">
 			<svg viewBox="0 0 24 24">
@@ -51,18 +51,12 @@
 		</div>
 		<div class="download-panel">
 			<h2 data-i18n="detail.downloads">Downloads</h2>
-			<p class="interface-version" data-i18n="interface.version"></p>
+			<p class="interface-version" data-i18n="interface.version">Version 1.0.37 · Revision 578</p>
 			<div class="actions">
-			<a class="button interface-download" download data-i18n="interface.download"></a>
+			<a class="button interface-download" href="../../data/upload/dl_interface_tool/if3-v1.0.37.zip" download data-i18n="interface.download">Download v1.0.37</a>
 			</div>
 		</div>
 		</section>
-
-      <section class="section" aria-labelledby="preview-title">
-        <div class="section-heading"><h2 id="preview-title" data-i18n="interface.preview">Info</h2></div>
-		
-		          Source available at:  <li><a href="https://gitlab.com/single-player/tools/rs2-interface-editor" data-i18n="map.name">https://gitlab.com/single-player/tools/rs2-interface-editor</a></li>
-      </section>
 
       <section class="section" aria-labelledby="features-title">
         <div class="section-heading"><h2 id="features-title" data-i18n="interface.features">Features</h2></div>
@@ -160,15 +154,5 @@
         <p class="footer-note" data-i18n="footer.disclaimer">This site is not affiliated with or endorsed by Jagex Ltd.</p>
       </div>
     </footer>
-	   <script>
-      document.querySelectorAll(".interface[data-version]").forEach(tool => {
-        const version = tool.dataset.version;
-        const download = tool.querySelector(".interface-download");
-
-        if (download) {
-          download.href = `../../data/upload/dl_interface_tool/if3-v${version}.zip`;
-        }
-      });
-    </script>
   </body>
 </html>
